@@ -3,6 +3,21 @@
     <channel>
         <title>Sukoon</title>
         <item>
+            <title>1.6.7</title>
+            <description><![CDATA[
+                <p>Sukoon 1.6.7 — ready for macOS 27.</p>
+                <ul>
+                <li><b>Menu icons stay put on macOS 27</b> — macOS 27 hides the icons in app menus by default. Sukoon's More menu keeps them, so Statistics, Adhkar, Qibla and the rest are still easy to find at a glance. Nothing changes on earlier versions of macOS.</li>
+                <li><b>Built with Xcode 27</b> — the app is slightly smaller, and the Shortcuts actions, notification checks and adhan-panel timing have been updated for the newer system.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Fri, 30 Oct 2026 15:11:03 +0400</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.6.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/MindMints/Sukoon-updates/releases/download/v1.6.7/Sukoon-1.6.7.zip" length="4282574" type="application/octet-stream" sparkle:edSignature="COs6gkNw1et5NKd4qPnAS6v+ptmvnbnZXd+4vK8Cqld2zhtdow0km5PY5s96ondgmxI8zGPuYWkmMFUvJnORDw=="/>
+        </item>
+        <item>
             <title>1.6.6</title>
             <description><![CDATA[
                 <p>Sukoon 1.6.6 — the adhan panel's buttons now actually work.</p>

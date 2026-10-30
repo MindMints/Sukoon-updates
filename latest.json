@@ -1,6 +1,6 @@
 {
-  "version": "1.6.6",
-  "build": 17,
-  "notes": "Sukoon 1.6.6 — the adhan panel's buttons now actually work. Stop and Dismiss respond to the whole button instead of just the thin ring around it. Your music now pauses for the adhan and resumes afterwards. And being muted in a meeting no longer means a full-volume adhan. Note: Adhan Widget is now Sukoon — download this update once, and after that updates install automatically.",
+  "version": "1.6.7",
+  "build": 18,
+  "notes": "Sukoon 1.6.7 — ready for macOS 27. The More menu keeps its icons on macOS 27, and the app is rebuilt with Xcode 27. Note: Adhan Widget is now Sukoon — download this update once, and after that updates install automatically.",
   "url": "https://github.com/MindMints/Sukoon-updates/releases/latest"
 }
