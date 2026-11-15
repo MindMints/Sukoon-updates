@@ -3,6 +3,22 @@
     <channel>
         <title>Sukoon</title>
         <item>
+            <title>1.6.8</title>
+            <description><![CDATA[
+                <p>Sukoon 1.6.8 — smoother adhan controls.</p>
+                <ul>
+                <li><b>Close means stop</b> — the ✕ on the adhan panel now stops the adhan and brings your music back, instead of just hiding the panel.</li>
+                <li><b>The adhan in Control Center</b> — the adhan now shows under Now Playing, so you can pause or stop it from Control Center or the keyboard's play/pause key.</li>
+                <li><b>Menu icons stay put on macOS 27</b> — the icons in the More menu no longer disappear a moment after it opens.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Sun, 15 Nov 2026 16:10:00 +0400</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.6.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/MindMints/Sukoon-updates/releases/download/v1.6.8/Sukoon-1.6.8.zip" length="4292507" type="application/octet-stream" sparkle:edSignature="XVdWF/OrYPqPNHmcQ7/jO4rciUsQIvCambL4AzV0GkGwwT5GFDYjd0HyyRffiFP6tB9fQB7UcpdWP8ep/UbkBA=="/>
+        </item>
+        <item>
             <title>1.6.7</title>
             <description><![CDATA[
                 <p>Sukoon 1.6.7 — ready for macOS 27.</p>

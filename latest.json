@@ -1,6 +1,6 @@
 {
-  "version": "1.6.7",
-  "build": 18,
-  "notes": "Sukoon 1.6.7 — ready for macOS 27. The More menu keeps its icons on macOS 27, and the app is rebuilt with Xcode 27. Note: Adhan Widget is now Sukoon — download this update once, and after that updates install automatically.",
+  "version": "1.6.8",
+  "build": 19,
+  "notes": "Sukoon 1.6.8 — the ✕ on the adhan panel now stops the adhan and brings your music back, the adhan shows in Control Center's Now Playing, and the More menu keeps its icons on macOS 27. Note: Adhan Widget is now Sukoon — download this update once, and after that updates install automatically.",
   "url": "https://github.com/MindMints/Sukoon-updates/releases/latest"
 }
