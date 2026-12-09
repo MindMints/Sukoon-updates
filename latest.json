@@ -1,6 +1,6 @@
 {
-  "version": "1.6.8",
-  "build": 19,
-  "notes": "Sukoon 1.6.8 — the ✕ on the adhan panel now stops the adhan and brings your music back, the adhan shows in Control Center's Now Playing, and the More menu keeps its icons on macOS 27. Note: Adhan Widget is now Sukoon — download this update once, and after that updates install automatically.",
+  "version": "1.6.10",
+  "build": 21,
+  "notes": "Sukoon 1.6.10 — at prayer time Sukoon now pauses Music or Spotify only if they are actually playing, and never starts your music or opens the Music app. Also new since 1.6.8: a Ramadan countdown, customisable widgets, and Siri prayer times. Note: Adhan Widget is now Sukoon — download this update once, and after that updates install automatically.",
   "url": "https://github.com/MindMints/Sukoon-updates/releases/latest"
 }

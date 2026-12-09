@@ -3,6 +3,22 @@
     <channel>
         <title>Sukoon</title>
         <item>
+            <title>1.6.10</title>
+            <description><![CDATA[
+                <p>Sukoon 1.6.10 — the adhan no longer starts your music.</p>
+                <ul>
+                <li><b>Only ever pauses</b> — at prayer time Sukoon now pauses Music or Spotify only if they are actually playing, and resumes them afterwards. It no longer starts music or opens the Music app when nothing was playing.</li>
+                <li><b>One-time permission</b> — the first time, macOS asks whether Sukoon may control Music or Spotify. Allow it so the adhan can pause your music.</li>
+                <li><b>Also new since 1.6.8</b> — a Ramadan countdown for suhoor and iftar, widgets you can customise, and Siri can tell you any prayer time.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Wed, 09 Dec 2026 08:45:00 +0400</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>1.6.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/MindMints/Sukoon-updates/releases/download/v1.6.10/Sukoon-1.6.10.zip" length="4349389" type="application/octet-stream" sparkle:edSignature="xg2lDiWuxGV2Ma2xex1pJdvyfUA12NzrsYS/cDUBEYhT+2YbouwpcrH2/8Fn4uDeC7PDcq8CX9mBOu10jwnSDA=="/>
+        </item>
+        <item>
             <title>1.6.8</title>
             <description><![CDATA[
                 <p>Sukoon 1.6.8 — smoother adhan controls.</p>
