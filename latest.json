@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "build": 23,
-  "notes": "Sukoon 2.0 — Living Sky, a full redesign. The popover shows the live sky coloured by today's prayer times, with a countdown, a sun-and-moon day arc and tap-to-mark-prayed. Tasbih, Qibla and Settings open inside the popover, and the adhan panel is new. Note: Adhan Widget is now Sukoon — download this update once, and after that updates install automatically.",
+  "version": "2.1.0",
+  "build": 25,
+  "notes": "Sukoon 2.1 — the full Hisn al-Muslim adhkar, a Hijri calendar with fasting days, a worship tracker, night times, and widgets that match the living sky in English and Arabic. Note: Adhan Widget is now Sukoon — download this update once, and after that updates install automatically.",
   "url": "https://github.com/MindMints/Sukoon-updates/releases/latest"
 }
