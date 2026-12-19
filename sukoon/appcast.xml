@@ -3,6 +3,22 @@
     <channel>
         <title>Sukoon</title>
         <item>
+            <title>2.1.1</title>
+            <description><![CDATA[
+                <p>Sukoon 2.1.1 — widget fixes.</p>
+                <ul>
+                <li><b>Medium and large widgets fill in again</b> — in 2.1.0 they could stay grey. They now draw right away and keep the countdown to the minute.</li>
+                <li><b>Widgets refresh after an update</b> — no more blank widgets until you restart your Mac.</li>
+                <li><b>The Hijri date and today's remembrance</b> now change at your city's midnight.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Sat, 19 Dec 2026 21:35:00 +0400</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/MindMints/Sukoon-updates/releases/download/v2.1.1/Sukoon-2.1.1.zip" length="5393135" type="application/octet-stream" sparkle:edSignature="CtLm38EWOV9u4HvfsI0Df2oq1f3s6RvbNCi9mm6AlKcReknLxbDhqZqrvmKeVhQDzGH0q1ptrtgP7MkmJ+5aAg=="/>
+        </item>
+        <item>
             <title>2.1.0</title>
             <description><![CDATA[
                 <p>Sukoon 2.1 — remembrance, the Hijri calendar and widgets that match the sky.</p>

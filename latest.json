@@ -1,6 +1,6 @@
 {
-  "version": "2.1.0",
-  "build": 25,
-  "notes": "Sukoon 2.1 — the full Hisn al-Muslim adhkar, a Hijri calendar with fasting days, a worship tracker, night times, and widgets that match the living sky in English and Arabic. Note: Adhan Widget is now Sukoon — download this update once, and after that updates install automatically.",
+  "version": "2.1.1",
+  "build": 26,
+  "notes": "Sukoon 2.1.1 — medium and large widgets fill in again, widgets refresh right after an update, and the Hijri date and today's remembrance change at your city's midnight.",
   "url": "https://github.com/MindMints/Sukoon-updates/releases/latest"
 }
